@@ -78,9 +78,8 @@ Android apps, data analysis with R & Python.
 
 ## Education
 
-- **TalTech, Tallinn University of Technology:** MSc Software Engineering, 2018 – 2020
-- **University of Tartu:** MSc Software Engineering, 2018 – 2020
-- **National Aviation Academy:** BSc Computer Engineering, 2013 – 2017
+- **MSc Software Engineering (joint programme):** TalTech (Tallinn University of Technology) & University of Tartu, 2018 – 2020
+- **BSc Computer Engineering:** National Aviation Academy, 2013 – 2017
 
 ---
 
@@ -92,14 +91,25 @@ Android apps, data analysis with R & Python.
 
 ## GitHub Stats
 
-![Ismayil's GitHub stats](https://github-readme-stats.vercel.app/api?username=IsmayilOfficial&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IsmayilOfficial&layout=compact&theme=dark)
+## Tech Stack
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ## Let's Connect
 
-I'm open to IT Specialist / IT Support / System Administrator roles in Baku, and to interesting side projects.
+I'm open to IT Specialist / IT Support / System Administrator roles in Baku, as well as AI and software development roles, and to interesting side projects.
 
 📧 **tahmazov.ismayil@gmail.com**  
 🔗 **linkedin.com/in/ismayil-tahmazov-3bab17141**
