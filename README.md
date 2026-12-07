@@ -2,7 +2,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ismayil%20Tahmazov&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=QA%20Engineer%20%C2%B7%20Manual%20%2B%20Automation&descSize=18&descAlignY=58" width="100%" alt="Ismayil Tahmazov, QA Engineer" />
  
-<img src="https://raw.githubusercontent.com/IsmayilOfficial/IsmayilOfficial/main/assets/profile.png" width="170" alt="Ismayil Tahmazov" />
+<img src="assets/profile.png" width="170" alt="Ismayil Tahmazov" />
  
 <br/>
  
