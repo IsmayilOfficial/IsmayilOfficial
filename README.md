@@ -170,12 +170,31 @@ My repositories go back to 2019 (Android in Kotlin and Java, Python and Django, 
  
 <br/>
  
-## 📊 GitHub stats
+## 📬 Let's connect
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+ 
+**🔧 Right now**<br/>
+Building a public QA portfolio: test plans, sample bug reports and an automation suite around my own apps.
+ 
+</td>
+<td width="50%" valign="top">
+ 
+**💼 Looking for**<br/>
+Full-time, on-site QA role in Baku, immediate start. Also remote freelance QA / data work.
+ 
+</td>
+</tr>
+</table>
  
 <div align="center">
  
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=IsmayilOfficial&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsmayilOfficial&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<br/>
+ 
+<a href="https://linkedin.com/in/ismayil-tahmazov-3bab17141"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tahmazov.ismayil@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
  
 <br/><br/>
  
