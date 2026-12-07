@@ -2,6 +2,10 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ismayil%20Tahmazov&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=QA%20Engineer%20%C2%B7%20Manual%20%2B%20Automation&descSize=18&descAlignY=58" width="100%" alt="Ismayil Tahmazov, QA Engineer" />
  
+<img src="https://raw.githubusercontent.com/IsmayilOfficial/IsmayilOfficial/main/assets/profile.png" width="170" alt="Ismayil Tahmazov" />
+ 
+<br/>
+ 
 <a href="https://github.com/IsmayilOfficial">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&lines=I+find+bugs+before+users+do.;Python+%7C+Playwright+%7C+Pytest+%7C+Postman+%7C+SQL;Fix+the+cause%2C+not+the+symptom.;Open+to+on-site+QA+roles+in+Baku" alt="Typing animation" />
 </a>
@@ -65,6 +69,29 @@ I'm a **QA engineer who started as a developer** and spent four years in IT supp
  
 <br/>
  
+## 💻 Coding & vibe coding
+ 
+I've written code the classic way since 2019 (Android in Kotlin and Java, Python and Django, web, Swift, Flutter). Lately I build much faster by **vibe coding**: I describe the product, let AI generate the first version, then do what a QA engineer does best, which is run it, break it and fix what's wrong.
+ 
+<table>
+<tr>
+<td align="center" width="25%"><h3>1️⃣</h3><b>Idea & spec</b><br/>What it must do, for whom, and what could go wrong</td>
+<td align="center" width="25%"><h3>2️⃣</h3><b>AI builds v1</b><br/>Google AI Studio / Gemini and other LLM tools</td>
+<td align="center" width="25%"><h3>3️⃣</h3><b>Test like a QA</b><br/>Exploratory runs, edge cases, security basics</td>
+<td align="center" width="25%"><h3>4️⃣</h3><b>Fix & document</b><br/>Log bugs, fix them, state limits honestly</td>
+</tr>
+</table>
+ 
+<div align="center">
+ 
+**170 repositories** · **Android → web → systems** · **Kotlin / Java → Python → TypeScript / React / Rust**
+ 
+</div>
+ 
+> **Honest note:** most of my 2026 projects are AI-assisted prototypes. I label what is real and what is simulated, because knowing the difference is a QA skill.
+ 
+<br/>
+ 
 ## 🚀 Featured projects
  
 <table>
@@ -101,6 +128,18 @@ I'm a **QA engineer who started as a developer** and spent four years in IT supp
 </table>
  
 <br/>
+ 
+## 🗂️ Project map
+ 
+| Area | Projects | What it shows |
+|---|---|---|
+| 🛡️ **Security** | isiSec | Systems thinking: Rust engine, IPC, encryption, update signing, threat modelling |
+| 🤖 **AI tools** | Nigar, StarryWalls | LLM integration, prompt design, Azerbaijani and Russian localisation |
+| 📊 **Data** | Mini BI, Stock-tool, 2020 YouTube analysis notebooks | Data cleaning, dashboards, Python and Jupyter analysis |
+| 🎬 **Media & web** | KinoVault, cutbench, LightNews | Front-end product thinking in TypeScript and React |
+| 📱 **Android** | Contacts permissions, sensors and maps, Firebase uploads, language teacher | Native mobile, permissions, Firebase: the base of my **mobile QA** |
+| 🧩 **Desktop-style tools** | Word-style editor, slides, photo tools, browser | Complex UI state and file handling |
+| 🎮 **Game prototypes** | A dozen small games | Game loops and state, built for fun and testing practice |
  
 ## 🧪 How I test
  
