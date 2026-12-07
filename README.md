@@ -1,117 +1,80 @@
-# Hi, I'm Ismayil Tahmazov 👋
+<div align="center"> <img src="assets/profile.jpg" width="160" height="160" style="border-radius:50%" alt="Ismayil Tahmazov"/>
+Ismayil Tahmazov
+QA Engineer · Manual + Automation · Baku, Azerbaijan
 
-### IT Specialist | Software Engineer | Problem Solver
+Typing SVG
 
-📍 Baku, Azerbaijan  
-💼 IT Specialist at Efir-az MMC (2021 – 2025)  
-🎓 MSc Software Engineering, TalTech & University of Tartu  
-📧 tahmazov.ismayil@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/ismayil-tahmazov-3bab17141)
+LinkedIn Email Показать изображение
 
----
+</div>
+👋 About me
 
-## About Me
+I'm a QA engineer who started as a developer and spent four years in IT support. That mix is my edge: I know how software is built, how real users break it, and how to trace a problem to its root cause instead of patching the symptom.
 
-I don't just fix computers. I make systems work so people can work in peace.
+🧪 Freelance QA testing for web and mobile products since 2023
+🤖 UI automation with Python + Playwright + Pytest, API checks with Postman, data checks with SQL
+📱 Former Android developer and data analyst (Kotlin, Java, Firebase, Jupyter)
+🎓 MSc Software Engineering, TalTech & University of Tartu
+📖 Author of QA Engineering Handbook (Azerbaijani)
+💼 Looking for a full-time, on-site QA role in Baku
 
-For 4+ years I was the person users called when something broke: IT Help Desk, networks, servers, CCTV, IP telephony, Windows / Linux, Active Directory, Microsoft 365. I explain problems in simple language, find the real cause, and make sure it doesn't come back.
+I build with AI, then I hunt the bugs. My own projects are my test labs.
 
-Before that I was a programmer: Android, Front-End, Data Analytics, Embedded Systems. That's why I don't just restart things, I understand how they work inside. Today I combine both sides and build my own AI-powered tools and security software.
+🧰 Toolbox
 
-> My rule: fix the cause, not the symptom.
+Testing & automation
 
----
+Показать изображение Показать изображение Показать изображение Показать изображение Показать изображение Показать изображение Показать изображение
 
-## Featured Projects
+Process & tools
 
-| Project | What it is |
-|---|---|
-| [**NİQAR**](https://github.com/IsmayilOfficial/Nigar-headhunter) | AI career agent in Azerbaijani. Chat with "Nigar", build a candidate profile, generate ATS-friendly CVs and cover letters, search vacancies, prepare for interviews and track replies in Gmail. AZ / RU support. |
-| [**StarryWalls**](https://github.com/IsmayilOfficial/StarryWalls) | AI wallpaper generator. Describe a scene, pick a painterly style, get a 2560×1440 wallpaper with a Windows safe-zone grid (icons, taskbar), daily auto wallpaper and live sky/weather blending. |
-| [**Mini BI**](https://github.com/IsmayilOfficial/FMdataA) | Lightweight Power BI-style data analysis tool. Import CSV/Excel, clean data, build interactive dashboards with cross-filtering, and get automatic insights in Azerbaijani or English. |
-| [**isiSec**](https://github.com/IsmayilOfficial/isi_sec) | Windows security suite. Rust service with a 4-layer scanner (SHA-256, YARA, heuristics, cloud lookup), ransomware behavior monitor, AES-256-GCM quarantine, browser web-protection extension, Electron + React UI. |
-| **simple_django_apps** | Small Django apps in Python. Learning by building, not by reading. |
+Показать изображение Показать изображение Показать изображение Показать изображение
 
----
+Building things (my test subjects)
 
-## What I Do Best
+Показать изображение Показать изображение Показать изображение Показать изображение Показать изображение
 
-### 🖥️ IT Support & Infrastructure
-- IT Help Desk: request intake, registration, prioritization & resolution
-- Windows, Linux CLI, Active Directory, Microsoft 365
-- LAN / WAN / VPN / Wi-Fi, TCP/IP, DHCP, DNS, VLAN
-- Server monitoring, Backup, Antivirus, Firewall
-- CCTV, IP Cameras, NVR / DVR, Access Control
-- IP Telephony, SCS, Fiber Optic infrastructure
+🚀 Featured projects
+Project	What it is	Status
+isiSec	Windows antivirus prototype: Rust 4-layer scan engine (SHA-256, YARA, heuristics, optional cloud lookup), ransomware behaviour monitor, AES-256-GCM quarantine, Manifest V3 browser extension, Electron + React UI	Prototype. Some modules are simulated and documented as such
+Nigar	AI career assistant in Azerbaijani and Russian: candidate profile, ATS-friendly CVs and cover letters, vacancy search, interview prep	Active
+Mini BI	Lightweight Power BI-style tool: CSV/Excel import, cleaning, cross-filtered dashboards, automatic insights in Azerbaijani or English	Active
+StarryWalls	AI wallpaper generator with a Windows safe-zone grid, daily auto wallpaper and live sky/weather blending	Active
+KinoVault	Web app for an online cinema	Active
+🧪 QA focus
 
-### 💻 Software & Development
-- **AI & Apps:** LLM-based tools, prompt design, Electron, React, TypeScript
-- **Systems:** Rust, Python, C, C++
-- **Mobile:** Kotlin, Java, Swift, Android Studio, Xcode
-- **Web:** HTML5, CSS, JavaScript, Django
-- **Data:** R, Python, SQL, SQLite, Firebase
-- **Embedded / IoT:** Arduino, ESP32, Z-Wave, Home Assistant
-- **Tools:** Git, Jira, Zendesk, Maven, Selenium
+What I check, whatever the product:
 
-### 🔧 Hardware
-- Computer & laptop diagnostics and repair
-- Component replacement: SSD, HDD, RAM, motherboard, screen, battery
-- Preventive maintenance, thermal paste, cleaning
+Functional and exploratory testing of web and mobile apps
+Regression and smoke suites automated with Playwright + Pytest
+API testing with Postman and Python
+Data validation with SQL
+Clear bug reports: steps, expected vs actual, severity, evidence
+Multilingual UI checks (Azerbaijani, Russian, English)
 
----
+🔧 In progress: a public QA portfolio with test plans, sample bug reports and an automation suite built around my own apps.
 
-## Experience
+🧭 Path
+text
+2013–2017  BSc Computer Engineering, National Aviation Academy
+2015–2017  Embedded systems programmer, NAASAT
+2018–2019  Freelance front-end developer
+2018–2020  MSc Software Engineering, TalTech & University of Tartu
+2019–2020  Android developer / data analyst, University of Tartu
+2021–2025  IT Specialist, Efir-az MMC (help desk, networks, servers, M365)
+2023–now   Freelance QA engineer (web + mobile)
+📊 GitHub stats
+<div align="center">
 
-**Efir-az MMC · IT Specialist** | 2021 – 2025  
-IT Help Desk, user support, software setup, computer repair, CCTV, server monitoring, IP telephony.
+Показать изображение Показать изображение
 
-**University of Tartu · Android Developer / Data Analyst** | 2019 – 2020  
-Android apps, data analysis with R & Python.
+</div>
+🌍 Languages
 
-**Freelancer · Front-End Developer** | 2018 – 2019
+🇦🇿 Azerbaijani (native) · 🇷🇺 Russian (fluent) · 🇹🇷 Turkish (fluent) · 🇬🇧 English (B1+)
 
-**NAASAT · Embedded Systems Programmer** | 2015 – 2017
+<div align="center">
 
-**Computer Repair · Repair / Support** | 2016 – 2022
+If something is broken, I'll find out why. If it works, I'll make it work better.
 
----
-
-## Education
-
-- **MSc Software Engineering (joint programme):** TalTech (Tallinn University of Technology) & University of Tartu, 2018 – 2020
-- **BSc Computer Engineering:** National Aviation Academy, 2013 – 2017
-
----
-
-## Languages
-
-🇦🇿 Azerbaijani (native) · 🇬🇧 English (excellent) · 🇷🇺 Russian (excellent) · 🇹🇷 Turkish (excellent)
-
----
-
-## GitHub Stats
-
-## Tech Stack
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## Let's Connect
-
-I'm open to IT Specialist / IT Support / System Administrator roles in Baku, as well as AI and software development roles, and to interesting side projects.
-
-📧 **tahmazov.ismayil@gmail.com**  
-🔗 **linkedin.com/in/ismayil-tahmazov-3bab17141**
-
-*If something is broken, I will find why. If it works, I will make it work better.*
+</div>
