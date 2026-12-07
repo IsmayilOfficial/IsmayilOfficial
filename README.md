@@ -23,24 +23,24 @@
  
 ## 👋 About me
  
-I'm a **QA engineer who started as a developer** and spent four years in IT support. That mix is my edge: I know how software is built, how real users break it, and how to trace a problem to its **root cause** instead of patching the symptom.
+I'm an **IT Specialist with 4 years in IT Support, now focused on QA**. I test web applications for real business logic, not just clicking buttons: **regression, permissions and data accuracy**. I verify report numbers in **SQL**, not just on screen.
  
 <table>
 <tr>
 <td width="50%" valign="top">
  
-🧪 Freelance **web and mobile QA** since 2023<br/>
+🧪 Freelance **QA on web applications**<br/>
 🤖 UI automation with **Python + Playwright + Pytest**<br/>
 🔌 API checks with **Postman**, data checks with **SQL**<br/>
-📱 Former **Android developer** and data analyst
+🛠️ IT Specialist at **Efir-az MMC** (2021 – present)
  
 </td>
 <td width="50%" valign="top">
  
-🎓 MSc Software Engineering, **TalTech & University of Tartu**<br/>
-📖 Author of the **QA Engineering Handbook** (Azerbaijani)<br/>
-🌍 Azerbaijani · Russian · Turkish · English<br/>
-💼 Looking for a **full-time on-site QA role in Baku**
+💼 **Full-time, on-site in Baku**, immediate start<br/>
+🌍 Also open to **remote freelance QA / data roles** (e.g. Germany)<br/>
+🎯 QA Engineer · IT Support · BI / Data Analyst · Data Engineer<br/>
+🤝 I use AI to draft test cases, then **verify manually**
  
 </td>
 </tr>
@@ -57,13 +57,17 @@ I'm a **QA engineer who started as a developer** and spent four years in IT supp
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
 <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6B46C1?style=for-the-badge" alt="Agile / Scrum" />
  
 <br/><br/>
  
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,rust,kotlin,java,electron,sqlite,git,github,linux,windows&perline=13" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,rust,kotlin,java,electron,git,github,windows&perline=11" alt="Tech stack icons" />
+ 
+<br/>
+ 
+<sub><b>IT support:</b> Windows · MS Office / Outlook · LAN / WAN / Wi-Fi · Active Directory · Group Policy (GPO) · 1C</sub>
  
 </div>
  
@@ -71,7 +75,7 @@ I'm a **QA engineer who started as a developer** and spent four years in IT supp
  
 ## 💻 Coding & vibe coding
  
-I've written code the classic way since 2019 (Android in Kotlin and Java, Python and Django, web, Swift, Flutter). Lately I build much faster by **vibe coding**: I describe the product, let AI generate the first version, then do what a QA engineer does best, which is run it, break it and fix what's wrong.
+My repositories go back to 2019 (Android in Kotlin and Java, Python and Django, web, Swift, Flutter). Lately I build much faster by **vibe coding**: I describe the product, let AI generate the first version, then do what a QA engineer does best, which is run it, break it and fix what's wrong.
  
 <table>
 <tr>
@@ -137,7 +141,7 @@ I've written code the classic way since 2019 (Android in Kotlin and Java, Python
 | 🤖 **AI tools** | Nigar, StarryWalls | LLM integration, prompt design, Azerbaijani and Russian localisation |
 | 📊 **Data** | Mini BI, Stock-tool, 2020 YouTube analysis notebooks | Data cleaning, dashboards, Python and Jupyter analysis |
 | 🎬 **Media & web** | KinoVault, cutbench, LightNews | Front-end product thinking in TypeScript and React |
-| 📱 **Android** | Contacts permissions, sensors and maps, Firebase uploads, language teacher | Native mobile, permissions, Firebase: the base of my **mobile QA** |
+| 📱 **Android** | Contacts permissions, sensors and maps, Firebase uploads, language teacher | Native mobile, permissions, Firebase |
 | 🧩 **Desktop-style tools** | Word-style editor, slides, photo tools, browser | Complex UI state and file handling |
 | 🎮 **Game prototypes** | A dozen small games | Game loops and state, built for fun and testing practice |
  
@@ -145,28 +149,24 @@ I've written code the classic way since 2019 (Android in Kotlin and Java, Python
  
 | | |
 |---|---|
-| 🔎 **Exploratory and functional** | Web and mobile apps, edge cases first |
-| ♻️ **Regression and smoke** | Automated with Playwright + Pytest |
-| 🔌 **API** | Postman collections and Python checks |
-| 🗄️ **Data** | SQL validation of what the UI shows |
-| 🐞 **Bug reports** | Steps, expected vs actual, severity, evidence |
-| 🌐 **Multilingual UI** | Azerbaijani, Russian and English checks |
+| ♻️ **Regression** | Re-checking what already worked, by hand and with Playwright + Pytest |
+| 🔐 **Permissions** | A user sees exactly what they should, and nothing more |
+| 🗄️ **Data accuracy** | Calculated values match across pages, tables and reports, verified in SQL |
+| 🔌 **API** | Postman checks |
+| 🐞 **Bug reports** | Steps to reproduce, screenshots, SQL evidence, expected vs actual |
+| 🤖 **AI in testing** | I generate test cases and compare report versions with AI, then verify manually before trusting the result |
+| 🧪 **Practice** | Cikumas, my personal QA practice project |
  
 > 🔧 **In progress:** a public QA portfolio with test plans, sample bug reports and an automation suite built around my own apps.
  
 <br/>
  
-## 🧭 Path
+## 🧭 Experience
  
 | Years | What |
 |---|---|
-| **2023 – now** | Freelance QA engineer, web and mobile |
-| **2021 – 2025** | IT Specialist, Efir-az MMC: help desk, networks, servers, Microsoft 365 |
-| **2019 – 2020** | Android developer / data analyst, University of Tartu |
-| **2018 – 2020** | MSc Software Engineering, TalTech & University of Tartu |
-| **2018 – 2019** | Freelance front-end developer |
-| **2015 – 2017** | Embedded systems programmer, NAASAT |
-| **2013 – 2017** | BSc Computer Engineering, National Aviation Academy |
+| **Ongoing** | Freelance QA on web applications: functional, regression, permissions and data-accuracy testing |
+| **2021 – present** | IT Specialist, Efir-az MMC: users, PCs, Windows, networks, Active Directory, GPO, 1C support |
  
 <br/>
  
